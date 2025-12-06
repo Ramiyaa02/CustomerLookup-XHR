@@ -1,0 +1,97 @@
+/* Background Gradient */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Center container with glassmorphism */
+.container {
+    width: 450px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    color: white;
+}
+
+/* Title */
+.container h2 {
+    text-align: center;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Input box */
+input {
+    padding: 12px;
+    width: 100%;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+/* Button */
+button {
+    padding: 14px;
+    width: 100%;
+    font-size: 18px;
+    font-weight: bold;
+    background: #ff9800;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+/* Button hover */
+button:hover {
+    background: #ff6f00;
+    transform: scale(1.05);
+}
+
+/* Result box */
+#info {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    display: none;
+    color: #fff;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Loading */
+.loading {
+    color: #ffe082;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Error */
+.error {
+    color: #ff5252;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Success */
+.success {
+    color: #b2ff59;
+    font-weight: bold;
+    font-size: 18px;
+}
